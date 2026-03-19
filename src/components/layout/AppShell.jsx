@@ -53,7 +53,7 @@ const AppShell = ({ children, activePage, onNavigate, darkMode, onToggleDark }) 
         {/* Logo + name */}
         <div className="flex items-center gap-2">
           <Logo />
-          <span className="text-xs font-bold tracking-widest uppercase"
+          <span className="text-xs font-bold tracking-widest uppercase hidden md:inline"
                 style={{ color: 'var(--text-primary)' }}>
             Conditioned
           </span>

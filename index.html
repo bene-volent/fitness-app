@@ -24,11 +24,11 @@
       (function () {
         // Fast synchronous check from localStorage
         var stored = localStorage.getItem('darkMode');
-        if (stored === 'false') {
-          document.documentElement.classList.remove('dark');
+        if (stored === 'true') {
+          document.documentElement.classList.add('dark');
         } else {
           // Default to dark on first load or if not set
-          document.documentElement.classList.add('dark');
+          document.documentElement.classList.remove('dark');
         }
       })();
     </script>

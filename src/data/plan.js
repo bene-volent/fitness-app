@@ -11,9 +11,9 @@ export const SCHEDULE = [
   { position: 0, morning: 'run',  evening: 'chest',     label: 'Chest Day'     },
   { position: 1, morning: 'rest', evening: 'back',      label: 'Back Day'      },
   { position: 2, morning: 'run',  evening: 'shoulders', label: 'Shoulders Day' },
-  { position: 3, morning: 'rest', evening: 'legs',      label: 'Legs Day'      },
+  { position: 3, morning: 'walk', evening: 'core',      label: 'Core Day'      },
   { position: 4, morning: 'run',  evening: 'arms',      label: 'Arms Day'      },
-  { position: 5, morning: 'walk', evening: 'core',      label: 'Core Day'      },
+  { position: 5, morning: 'rest', evening: 'legs',      label: 'Legs Day'      },
   { position: 6, morning: 'rest', evening: 'rest',      label: 'Rest Day'      },
 ];
 
